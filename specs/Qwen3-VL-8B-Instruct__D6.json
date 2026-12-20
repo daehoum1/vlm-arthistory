@@ -1,0 +1,332 @@
+[
+{
+"name": "none|year",
+"mode": "none",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "none|style",
+"mode": "none",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|global|multi|1.0|year",
+"mode": "remove",
+"dir": "global",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|global|multi|0.5|year",
+"mode": "remove",
+"dir": "global",
+"layers": [
+16,
+24,
+32
+],
+"strength": 0.5,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|global|L24|1.0|year",
+"mode": "remove",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|style_ctrl|multi|1.0|year",
+"mode": "remove",
+"dir": "style_ctrl",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|between|multi|1.0|year",
+"mode": "remove",
+"dir": "between",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|style_rel|multi|1.0|year",
+"mode": "remove",
+"dir": "style_rel",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|shuf|multi|1.0|year",
+"mode": "remove",
+"dir": "shuf",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|randvm0|multi|1.0|year",
+"mode": "remove",
+"dir": "randvm0",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|randvm1|multi|1.0|year",
+"mode": "remove",
+"dir": "randvm1",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|randvm2|multi|1.0|year",
+"mode": "remove",
+"dir": "randvm2",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|randvm3|multi|1.0|year",
+"mode": "remove",
+"dir": "randvm3",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|randvm4|multi|1.0|year",
+"mode": "remove",
+"dir": "randvm4",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "remove|global|multi|1.0|style",
+"mode": "remove",
+"dir": "global",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|global|multi|0.5|style",
+"mode": "remove",
+"dir": "global",
+"layers": [
+16,
+24,
+32
+],
+"strength": 0.5,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|global|L24|1.0|style",
+"mode": "remove",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|style_ctrl|multi|1.0|style",
+"mode": "remove",
+"dir": "style_ctrl",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|between|multi|1.0|style",
+"mode": "remove",
+"dir": "between",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|style_rel|multi|1.0|style",
+"mode": "remove",
+"dir": "style_rel",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|shuf|multi|1.0|style",
+"mode": "remove",
+"dir": "shuf",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|randvm0|multi|1.0|style",
+"mode": "remove",
+"dir": "randvm0",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|randvm1|multi|1.0|style",
+"mode": "remove",
+"dir": "randvm1",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|randvm2|multi|1.0|style",
+"mode": "remove",
+"dir": "randvm2",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|randvm3|multi|1.0|style",
+"mode": "remove",
+"dir": "randvm3",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "remove|randvm4|multi|1.0|style",
+"mode": "remove",
+"dir": "randvm4",
+"layers": [
+16,
+24,
+32
+],
+"strength": 1.0,
+"pos": "all",
+"task": "style"
+}
+]

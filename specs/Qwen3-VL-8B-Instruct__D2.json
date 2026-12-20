@@ -1,0 +1,178 @@
+[
+{
+"name": "add|global|L24|-0.3|last|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "last",
+"task": "year"
+},
+{
+"name": "add|global|L24|0.3|last|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "last",
+"task": "year"
+},
+{
+"name": "add|global|L24|-0.3|last|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "last",
+"task": "style"
+},
+{
+"name": "add|global|L24|0.3|last|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "last",
+"task": "style"
+},
+{
+"name": "add|global|L24|-0.3|prompt|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "prompt",
+"task": "year"
+},
+{
+"name": "add|global|L24|0.3|prompt|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "prompt",
+"task": "year"
+},
+{
+"name": "add|global|L24|-0.3|prompt|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "prompt",
+"task": "style"
+},
+{
+"name": "add|global|L24|0.3|prompt|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "prompt",
+"task": "style"
+},
+{
+"name": "add|global|L24|-0.3|image|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "image",
+"task": "year"
+},
+{
+"name": "add|global|L24|0.3|image|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "image",
+"task": "year"
+},
+{
+"name": "add|global|L24|-0.3|image|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "image",
+"task": "style"
+},
+{
+"name": "add|global|L24|0.3|image|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "image",
+"task": "style"
+},
+{
+"name": "add|global|L24|-0.3|gen|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "gen",
+"task": "year"
+},
+{
+"name": "add|global|L24|0.3|gen|year",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "gen",
+"task": "year"
+},
+{
+"name": "add|global|L24|-0.3|gen|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": -0.3,
+"pos": "gen",
+"task": "style"
+},
+{
+"name": "add|global|L24|0.3|gen|style",
+"mode": "add",
+"dir": "global",
+"layers": [
+24
+],
+"strength": 0.3,
+"pos": "gen",
+"task": "style"
+}
+]

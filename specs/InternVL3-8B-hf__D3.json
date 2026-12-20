@@ -1,0 +1,222 @@
+[
+{
+"name": "add|style_ctrl|L21|-0.3|all|year",
+"mode": "add",
+"dir": "style_ctrl",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|style_ctrl|L21|0.3|all|year",
+"mode": "add",
+"dir": "style_ctrl",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|style_ctrl|L21|-0.3|all|style",
+"mode": "add",
+"dir": "style_ctrl",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|style_ctrl|L21|0.3|all|style",
+"mode": "add",
+"dir": "style_ctrl",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|between|L21|-0.3|all|year",
+"mode": "add",
+"dir": "between",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|between|L21|0.3|all|year",
+"mode": "add",
+"dir": "between",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|between|L21|-0.3|all|style",
+"mode": "add",
+"dir": "between",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|between|L21|0.3|all|style",
+"mode": "add",
+"dir": "between",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|style_rel|L21|-0.3|all|year",
+"mode": "add",
+"dir": "style_rel",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|style_rel|L21|0.3|all|year",
+"mode": "add",
+"dir": "style_rel",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|style_rel|L21|-0.3|all|style",
+"mode": "add",
+"dir": "style_rel",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|style_rel|L21|0.3|all|style",
+"mode": "add",
+"dir": "style_rel",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|shuf|L21|-0.3|all|year",
+"mode": "add",
+"dir": "shuf",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|shuf|L21|0.3|all|year",
+"mode": "add",
+"dir": "shuf",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|shuf|L21|-0.3|all|style",
+"mode": "add",
+"dir": "shuf",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|shuf|L21|0.3|all|style",
+"mode": "add",
+"dir": "shuf",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|shuf_ws|L21|-0.3|all|year",
+"mode": "add",
+"dir": "shuf_ws",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|shuf_ws|L21|0.3|all|year",
+"mode": "add",
+"dir": "shuf_ws",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "year"
+},
+{
+"name": "add|shuf_ws|L21|-0.3|all|style",
+"mode": "add",
+"dir": "shuf_ws",
+"layers": [
+21
+],
+"strength": -0.3,
+"pos": "all",
+"task": "style"
+},
+{
+"name": "add|shuf_ws|L21|0.3|all|style",
+"mode": "add",
+"dir": "shuf_ws",
+"layers": [
+21
+],
+"strength": 0.3,
+"pos": "all",
+"task": "style"
+}
+]
