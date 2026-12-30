@@ -2,7 +2,7 @@
 
 Code, evaluation lists and raw answers of the intervention experiments for
 
-> **One Painting, Separate Routes: Probing and Steering Art-Historical Time in Multimodal Large Language Models**
+> **Question-Dependent Use of Temporal Evidence in Multimodal Large Language Models for Painting Analysis**
 > Yoorim Kim, Jungyeob Han, Daeho Um
 
 The study asks how multimodal large language models (MLLMs) represent the time of paintings. Open-weight MLLMs are

@@ -1,4 +1,4 @@
-# One Painting, Separate Routes: experiments on probing and steering art-historical time
+# Question-dependent use of temporal evidence: intervention experiments
 
 All paths are relative to this folder (`tmm/`). It reads the earlier project one level up (`../data`, `../results`, `../scripts`) and never writes there.
 
