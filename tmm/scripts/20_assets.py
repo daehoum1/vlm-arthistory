@@ -134,9 +134,10 @@ def fig_format():
                 r = r.iloc[0]
                 for k, o, mk, fc in (('ba_year', -.13, 'o', COL[m]), ('ba_ab', .13, 'D', 'white')):
                     a.plot([x + o] * 2, [100 * r[k + '_lo'], 100 * r[k + '_hi']], color=COL[m], lw=.9); a.plot(x + o, 100 * r[k], mk, ms=3.8, mfc=fc, mec=COL[m], mew=.9)
-            a.axhline(50, color='#999', lw=.6, ls=':'); a.set_ylim(42, 101); a.set_xticks(range(len(cs))); a.set_xticklabels([l for _, l in cs], rotation=35, ha='right'); a.text(.03, .05, f'before {Th}?', transform=a.transAxes, fontsize=7)
+            a.axhline(50, color='#999', lw=.6, ls=':'); a.set_ylim(42, 101); a.set_xticks(range(len(cs))); a.set_xticklabels([l for _, l in cs], rotation=35, ha='right')
             if i == 0: a.set_title(NM[m], fontsize=8)
-            if j == 0: a.set_ylabel('Bal. accuracy (%)')
+            if j == 0: a.set_ylabel(f'before {Th}?\nbal. accuracy (%)')
+            if i == 0 and j == 0: a.text(.98, 51, 'chance', transform=a.get_yaxis_transform(), fontsize=6, color='#777', ha='right', va='bottom')
     h = [plt.Line2D([], [], marker='o', ls='', color='#444', ms=4, label='from generated year'), plt.Line2D([], [], marker='D', ls='', mfc='white', mec='#444', ms=3.8, label='A/B answer')]
     fig.legend(handles=h, ncol=2, loc='upper center', frameon=False, bbox_to_anchor=(.55, 1.02)); fig.tight_layout(rect=(0, 0, 1, .95), h_pad=.4, w_pad=.4); fig.savefig(F / 'format.pdf'); plt.close(fig)
 def full_table(ds, sub, name, order):
