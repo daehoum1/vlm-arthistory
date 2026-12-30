@@ -1,0 +1,72 @@
+# Analysis settings for the TMM revision, fixed BEFORE any new intervention output was generated.
+# Not a preregistration: layers, strengths and the WikiArt results were known from the earlier exploratory work.
+# Any later change goes to a new file (experiments_v2.yaml, ...) with the reason in docs/DEVIATIONS.md.
+version: 2
+written: 2026-12-26   # before any new intervention output existed (results/raw was empty)
+
+models:
+  primary:
+    Qwen/Qwen3-VL-8B-Instruct:   {commit: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b, n_layers: 36, remove_layers: [16, 24, 32], mid: 24}
+    OpenGVLab/InternVL3-8B-hf:   {commit: 259a3b64a14623c0ec91a045cb43f7c5af5fa6af, n_layers: 28, remove_layers: [14, 21, 26], mid: 21}
+  secondary_same_relative_depth:   # run only after the primary matrix is complete
+    Qwen/Qwen3-VL-2B-Instruct:   {n_layers: 28, remove_layers: [12, 19, 25], mid: 19}
+    Qwen/Qwen3-VL-4B-Instruct:   {n_layers: 36, remove_layers: [16, 24, 32], mid: 24}
+    Qwen/Qwen3-VL-32B-Instruct:  {n_layers: 64, remove_layers: [28, 43, 57], mid: 43}
+    OpenGVLab/InternVL3-2B-hf:   {n_layers: 28, remove_layers: [14, 21, 26], mid: 21}
+    OpenGVLab/InternVL3-14B-hf:  {n_layers: 48, remove_layers: [24, 36, 45], mid: 36}
+    OpenGVLab/InternVL3-38B-hf:  {n_layers: 64, remove_layers: [32, 48, 59], mid: 48}
+
+generation: {dtype: bfloat16, decoding: greedy, max_new_tokens: 24, qwen_max_pixels: 200704, qwen_min_pixels: 100352, padding: left}
+
+samples:
+  primary: {source: wikidata, rule: "mapped movement AND creator name not in WikiArt (normalized-name rule of the original paper)", n: 1018, creators: 514}
+  strict_sensitivity: {rule: "primary minus creators resolved to a WikiArt artist by any Wikidata label/alias, minus unknown creators", n: 934, creators: 468}
+  year_extension: {rule: "creator name not in WikiArt", n: 2461}
+  secondary: {year_all: 3623, style_mapped: 1718}
+  wikiart_reference: {file: data/rev_remove.csv, n: 1071, directions: "fold-specific, artist-disjoint"}
+
+directions:
+  prompt: year
+  position: last valid prompt token
+  layer_output: decoder layer output
+  wikiart_test: "training folds of GroupKFold(5) over artists (identical to the earlier work)"
+  external: "u = renormalized mean of the five fold directions, sign-aligned to increasing WikiArt year; mu, mean norm and SD from all 5,580 WikiArt states; orthogonal controls and PC1 computed on the same states with that u"
+  time: covariance direction (Eq. 1)
+  orthogonal_control: first principal component of the training states after projecting out u (pc2orth)
+  pc1: first principal component of the training states, no year labels; sign aligned on WikiArt for additions only
+  shuffled: covariance direction with globally permuted years, seeds 0-2
+  magnitude_matched: "for every painting and layer, the signed amount removed along u is subtracted along an orthogonal unit vector instead (leading orthogonal PC; 3 high-variance and 2 isotropic random directions)"
+  high_variance_orthogonal: 5 random unit vectors in the span of the top-10 PCs with u projected out
+  between, within, within_style_shuffle: as in the earlier work
+  period_subspace: orthonormal basis of centered century means (7 bins -> rank 6), year prompt; control = top-6 PCs orthogonal to it
+  style_subspace: orthonormal basis of centered style means (27 -> rank 26), style prompt; control = top-26 PCs orthogonal to it
+
+intervention:
+  position: last valid prompt token and all generated tokens (lastgen)
+  removal: {beta: [1.0, 0.5], layers: [three, mid, dense]}      # dense = every layer from the first removal layer to the last
+  addition: {layer: mid, alpha: [0.05, 0.3], signs: [-1, 1]}
+  center: year-prompt center; sensitivity = question-specific WikiArt center
+
+format_control:
+  thresholds: {primary: 1907, secondary: 1773}   # median and first quartile of the 5,580 WikiArt training years
+  prompts:
+    ab: "When was this painting created? A. Before {T}. B. In or after {T}. Answer only A or B."
+    ba: "When was this painting created? A. In or after {T}. B. Before {T}. Answer only A or B."
+  copy: "Ignore the picture and copy this number exactly: {N}. Answer with a single four-digit number only."
+  copy_numbers: "uniform integers 1400-2020, numpy default_rng(0), one per painting"
+
+statistics:
+  resampling: creators (WikiArt artists), 2,000 paired cluster bootstrap draws shared by all conditions and models, seed 0, percentile 95% CI
+  primary_outcomes: [change of year MAE (positive = worse), change of style accuracy in points (positive = better)]
+  primary_contrasts:       # one Holm family of six
+    - "time removal minus orthogonal-control removal, per model and outcome (4)"
+    - "difference between models of that contrast, per outcome (2)"
+  key_secondary_contrast: "time removal minus magnitude-matched orthogonal control (same six tests, separate Holm family)"
+  also_reported: [change against no intervention, Pearson r, absolute and signed shift, parse failures, style transitions, period of chosen style]
+  failures: "parse failures excluded pairwise and reported; if rates differ, style failures counted as wrong and share within 10 years over all paintings"
+
+secondary_mechanism:       # planned, exploratory
+  offline_probes: "ridge and MLP/kNN year probes on states with u removed (is the remaining information nonlinear?)"
+  attention_knockout: "last and generated tokens cannot attend to image tokens (or to question tokens) in all layers / early, middle, late third; also combined with three-layer time removal from the first removal layer on"
+  post_intervention_states: "ridge year probe at every layer after removal, WikiArt 5,580, artist-disjoint folds"
+seed: 0

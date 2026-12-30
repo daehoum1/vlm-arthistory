@@ -1,0 +1,6 @@
+4cc8cef9615401e7b5a7903e756f80660029b1e49311111a8ffdfd91461e4325  config/experiments_v10_confirm.yaml
+3cb751cb01c17e08c96efe97091522440d47f92afc897bdd0911772dda2abf9a  scripts/22_confirm.py
+e586f3c810ad214090d7bc69757f4de677d958dc6040b24364d425973f280c8a  scripts/04_run.py
+7b9211ee304154880ee56ae9556eac9a44d60073cc1739dbaeb63ee887d4dd29  results/directions/Qwen3-VL-8B-Instruct.npz
+1a0c70ca53c59d70f491b2074515f61b4df716c309e4267380c05b26ee1e3a1a  results/directions/InternVL3-8B-hf.npz
+Tue Dec 29 02:40:03 UTC 2026

@@ -1,0 +1,22 @@
+# Confirmation of the window analysis on held-out paintings. Fixed BEFORE any window removal was run on them.
+# Not a public preregistration: the window was found on the main sample (v6, v8), and removal at three layers had already been
+# run on the held-out paintings (year extension of v2).
+version: 10
+question: "Does removal of the year axis at every layer of the late middle window degrade dating more than equal displacement in other directions?"
+sample:
+  rule: "creator name not in WikiArt AND movement not among the 27 style labels (wikidata().held)"
+  n: 1443
+  creators: 748
+  note: "no style label, so only the year question is tested; earlier works than the main sample (median year 1683 against 1875)"
+models: [Qwen3-VL-8B-Instruct, InternVL3-8B-hf]
+window: {Qwen3-VL-8B-Instruct: "layers 24-31", InternVL3-8B-hf: "layers 21-25"}   # w2, unchanged from v6
+direction: "time direction of the year question, estimated on WikiArt; files unchanged since 2026-12-26"
+conditions: [none, "rm|time|w2|1", "mi|pc2orth@0|w2|1", "mi|pc2orth@1|w2|1", "mi|pc2orth@2|w2|1", "mi|randorth0@1|w2|1", "mi|randorth1@1|w2|1"]
+outcome: "MAE of the answered year; parse failures excluded and reported"
+statistics: "2,000 bootstrap draws of creators, seed 0, paired across conditions, 95% percentile intervals"
+decision_rule: >
+  Confirmed if, in BOTH models, (a) the increase of the MAE under window removal against no intervention and (b) the difference to
+  EACH of the five matched controls have 95% intervals above zero. All parts must hold, so no correction for multiplicity is needed.
+  Otherwise: not confirmed. The outcome is reported in the paper in either case.
+sensitivity: ["held_new: creators absent from the main sample (n=1312, 715 creators)", "held_strict: creators identified and without a WikiArt alias (n=1169)"]
+analysis: scripts/22_confirm.py
