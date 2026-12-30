@@ -1,0 +1,161 @@
+model,cond,layer,point,r,sd_ratio
+Qwen3-VL-8B-Instruct,none,16,before,0.6796715144885029,1.0
+Qwen3-VL-8B-Instruct,none,16,after,0.6796715144885029,1.0
+Qwen3-VL-8B-Instruct,none,17,before,0.6957368307729221,1.0
+Qwen3-VL-8B-Instruct,none,17,after,0.6957368307729221,1.0
+Qwen3-VL-8B-Instruct,none,18,before,0.7180873405308246,1.0
+Qwen3-VL-8B-Instruct,none,18,after,0.7180873405308246,1.0
+Qwen3-VL-8B-Instruct,none,19,before,0.6892294890062485,1.0
+Qwen3-VL-8B-Instruct,none,19,after,0.6892294890062485,1.0
+Qwen3-VL-8B-Instruct,none,20,before,0.7103050469524922,1.0
+Qwen3-VL-8B-Instruct,none,20,after,0.7103050469524922,1.0
+Qwen3-VL-8B-Instruct,none,21,before,0.7458510755301963,1.0
+Qwen3-VL-8B-Instruct,none,21,after,0.7458510755301963,1.0
+Qwen3-VL-8B-Instruct,none,22,before,0.7477767527714793,1.0
+Qwen3-VL-8B-Instruct,none,22,after,0.7477767527714793,1.0
+Qwen3-VL-8B-Instruct,none,23,before,0.8317175250072982,1.0
+Qwen3-VL-8B-Instruct,none,23,after,0.8317175250072982,1.0
+Qwen3-VL-8B-Instruct,none,24,before,0.8854996638413357,1.0
+Qwen3-VL-8B-Instruct,none,24,after,0.8854996638413357,1.0
+Qwen3-VL-8B-Instruct,none,25,before,0.8863169288394376,1.0
+Qwen3-VL-8B-Instruct,none,25,after,0.8863169288394376,1.0
+Qwen3-VL-8B-Instruct,none,26,before,0.9152510070112762,1.0
+Qwen3-VL-8B-Instruct,none,26,after,0.9152510070112762,1.0
+Qwen3-VL-8B-Instruct,none,27,before,0.9167743121285652,1.0
+Qwen3-VL-8B-Instruct,none,27,after,0.9167743121285652,1.0
+Qwen3-VL-8B-Instruct,none,28,before,0.9215732329513451,1.0
+Qwen3-VL-8B-Instruct,none,28,after,0.9215732329513451,1.0
+Qwen3-VL-8B-Instruct,none,29,before,0.9050639647760874,1.0
+Qwen3-VL-8B-Instruct,none,29,after,0.9050639647760874,1.0
+Qwen3-VL-8B-Instruct,none,30,before,0.9234097915680234,1.0
+Qwen3-VL-8B-Instruct,none,30,after,0.9234097915680234,1.0
+Qwen3-VL-8B-Instruct,none,31,before,0.9239237882216202,1.0
+Qwen3-VL-8B-Instruct,none,31,after,0.9239237882216202,1.0
+Qwen3-VL-8B-Instruct,none,32,before,0.916828282200859,1.0
+Qwen3-VL-8B-Instruct,none,32,after,0.916828282200859,1.0
+Qwen3-VL-8B-Instruct,none,33,before,0.9166046659301493,1.0
+Qwen3-VL-8B-Instruct,none,33,after,0.9166046659301493,1.0
+Qwen3-VL-8B-Instruct,none,34,before,0.9131411366183605,1.0
+Qwen3-VL-8B-Instruct,none,34,after,0.9131411366183605,1.0
+Qwen3-VL-8B-Instruct,none,35,before,0.9117612804222077,1.0
+Qwen3-VL-8B-Instruct,none,35,after,0.9117612804222077,1.0
+Qwen3-VL-8B-Instruct,first site,16,before,0.6796715144885029,1.0
+Qwen3-VL-8B-Instruct,first site,16,after,0.0004750591419505825,0.015225893817842007
+Qwen3-VL-8B-Instruct,first site,17,before,0.5971439275064383,0.42065706849098206
+Qwen3-VL-8B-Instruct,first site,17,after,0.5971439275064383,0.42065706849098206
+Qwen3-VL-8B-Instruct,first site,18,before,0.6836462568827615,0.7627442479133606
+Qwen3-VL-8B-Instruct,first site,18,after,0.6836462568827615,0.7627442479133606
+Qwen3-VL-8B-Instruct,first site,19,before,0.6610568068570036,0.8541169762611389
+Qwen3-VL-8B-Instruct,first site,19,after,0.6610568068570036,0.8541169762611389
+Qwen3-VL-8B-Instruct,first site,20,before,0.6945100427257156,0.9146392941474915
+Qwen3-VL-8B-Instruct,first site,20,after,0.6945100427257156,0.9146392941474915
+Qwen3-VL-8B-Instruct,first site,21,before,0.7396356573539827,0.9412087798118591
+Qwen3-VL-8B-Instruct,first site,21,after,0.7396356573539827,0.9412087798118591
+Qwen3-VL-8B-Instruct,first site,22,before,0.7429354399843954,0.9508213996887207
+Qwen3-VL-8B-Instruct,first site,22,after,0.7429354399843954,0.9508213996887207
+Qwen3-VL-8B-Instruct,first site,23,before,0.8325470412033105,0.9672061204910278
+Qwen3-VL-8B-Instruct,first site,23,after,0.8325470412033105,0.9672061204910278
+Qwen3-VL-8B-Instruct,first site,24,before,0.8866918518521764,0.9876176118850708
+Qwen3-VL-8B-Instruct,first site,24,after,0.8866918518521764,0.9876176118850708
+Qwen3-VL-8B-Instruct,first site,25,before,0.887578499790118,0.9875805377960205
+Qwen3-VL-8B-Instruct,first site,25,after,0.887578499790118,0.9875805377960205
+Qwen3-VL-8B-Instruct,first site,26,before,0.9158774570238067,0.9909349679946899
+Qwen3-VL-8B-Instruct,first site,26,after,0.9158774570238067,0.9909349679946899
+Qwen3-VL-8B-Instruct,first site,27,before,0.9173617138546788,0.991300106048584
+Qwen3-VL-8B-Instruct,first site,27,after,0.9173617138546788,0.991300106048584
+Qwen3-VL-8B-Instruct,first site,28,before,0.9219943595294223,0.9903175830841064
+Qwen3-VL-8B-Instruct,first site,28,after,0.9219943595294223,0.9903175830841064
+Qwen3-VL-8B-Instruct,first site,29,before,0.905458614216282,0.9894861578941345
+Qwen3-VL-8B-Instruct,first site,29,after,0.905458614216282,0.9894861578941345
+Qwen3-VL-8B-Instruct,first site,30,before,0.9237428538916548,0.9918267726898193
+Qwen3-VL-8B-Instruct,first site,30,after,0.9237428538916548,0.9918267726898193
+Qwen3-VL-8B-Instruct,first site,31,before,0.9241954239999964,0.9925965070724487
+Qwen3-VL-8B-Instruct,first site,31,after,0.9241954239999964,0.9925965070724487
+Qwen3-VL-8B-Instruct,first site,32,before,0.917094765947671,0.992554247379303
+Qwen3-VL-8B-Instruct,first site,32,after,0.917094765947671,0.992554247379303
+Qwen3-VL-8B-Instruct,first site,33,before,0.916972678194765,0.9922487139701843
+Qwen3-VL-8B-Instruct,first site,33,after,0.916972678194765,0.9922487139701843
+Qwen3-VL-8B-Instruct,first site,34,before,0.9135689719116912,0.9915916323661804
+Qwen3-VL-8B-Instruct,first site,34,after,0.9135689719116912,0.9915916323661804
+Qwen3-VL-8B-Instruct,first site,35,before,0.91226084939788,0.9924632906913757
+Qwen3-VL-8B-Instruct,first site,35,after,0.91226084939788,0.9924632906913757
+Qwen3-VL-8B-Instruct,three sites,16,before,0.6796715144885029,1.0
+Qwen3-VL-8B-Instruct,three sites,16,after,0.0004750591419505825,0.015225893817842007
+Qwen3-VL-8B-Instruct,three sites,17,before,0.5971439275064383,0.42065706849098206
+Qwen3-VL-8B-Instruct,three sites,17,after,0.5971439275064383,0.42065706849098206
+Qwen3-VL-8B-Instruct,three sites,18,before,0.6836462568827615,0.7627442479133606
+Qwen3-VL-8B-Instruct,three sites,18,after,0.6836462568827615,0.7627442479133606
+Qwen3-VL-8B-Instruct,three sites,19,before,0.6610568068570036,0.8541169762611389
+Qwen3-VL-8B-Instruct,three sites,19,after,0.6610568068570036,0.8541169762611389
+Qwen3-VL-8B-Instruct,three sites,20,before,0.6945100427257156,0.9146392941474915
+Qwen3-VL-8B-Instruct,three sites,20,after,0.6945100427257156,0.9146392941474915
+Qwen3-VL-8B-Instruct,three sites,21,before,0.7396356573539827,0.9412087798118591
+Qwen3-VL-8B-Instruct,three sites,21,after,0.7396356573539827,0.9412087798118591
+Qwen3-VL-8B-Instruct,three sites,22,before,0.7429354399843954,0.9508213996887207
+Qwen3-VL-8B-Instruct,three sites,22,after,0.7429354399843954,0.9508213996887207
+Qwen3-VL-8B-Instruct,three sites,23,before,0.8325470412033105,0.9672061204910278
+Qwen3-VL-8B-Instruct,three sites,23,after,0.8325470412033105,0.9672061204910278
+Qwen3-VL-8B-Instruct,three sites,24,before,0.8866918518521764,0.9876176118850708
+Qwen3-VL-8B-Instruct,three sites,24,after,-0.06874903568124012,0.0004446224484127015
+Qwen3-VL-8B-Instruct,three sites,25,before,0.23313002584010287,0.05467460677027702
+Qwen3-VL-8B-Instruct,three sites,25,after,0.23313002584010287,0.05467460677027702
+Qwen3-VL-8B-Instruct,three sites,26,before,0.891270581919325,0.21861404180526733
+Qwen3-VL-8B-Instruct,three sites,26,after,0.891270581919325,0.21861404180526733
+Qwen3-VL-8B-Instruct,three sites,27,before,0.9036133722213796,0.2672078013420105
+Qwen3-VL-8B-Instruct,three sites,27,after,0.9036133722213796,0.2672078013420105
+Qwen3-VL-8B-Instruct,three sites,28,before,0.9060692962722907,0.33585578203201294
+Qwen3-VL-8B-Instruct,three sites,28,after,0.9060692962722907,0.33585578203201294
+Qwen3-VL-8B-Instruct,three sites,29,before,0.8443979409984408,0.3457234501838684
+Qwen3-VL-8B-Instruct,three sites,29,after,0.8443979409984408,0.3457234501838684
+Qwen3-VL-8B-Instruct,three sites,30,before,0.9093464095323388,0.45054948329925537
+Qwen3-VL-8B-Instruct,three sites,30,after,0.9093464095323388,0.45054948329925537
+Qwen3-VL-8B-Instruct,three sites,31,before,0.9055545858198866,0.47400525212287903
+Qwen3-VL-8B-Instruct,three sites,31,after,0.9055545858198866,0.47400525212287903
+Qwen3-VL-8B-Instruct,three sites,32,before,0.8891085555330019,0.47995129227638245
+Qwen3-VL-8B-Instruct,three sites,32,after,0.030801617931338787,0.0009318863740190864
+Qwen3-VL-8B-Instruct,three sites,33,before,-0.20406246108314544,0.03769868239760399
+Qwen3-VL-8B-Instruct,three sites,33,after,-0.20406246108314544,0.03769868239760399
+Qwen3-VL-8B-Instruct,three sites,34,before,-0.28663460465007795,0.06476197391748428
+Qwen3-VL-8B-Instruct,three sites,34,after,-0.28663460465007795,0.06476197391748428
+Qwen3-VL-8B-Instruct,three sites,35,before,0.12336715773787518,0.06386639922857285
+Qwen3-VL-8B-Instruct,three sites,35,after,0.12336715773787518,0.06386639922857285
+Qwen3-VL-8B-Instruct,third site,16,before,0.6796715144885029,1.0
+Qwen3-VL-8B-Instruct,third site,16,after,0.6796715144885029,1.0
+Qwen3-VL-8B-Instruct,third site,17,before,0.6957368307729221,1.0
+Qwen3-VL-8B-Instruct,third site,17,after,0.6957368307729221,1.0
+Qwen3-VL-8B-Instruct,third site,18,before,0.7180873405308246,1.0
+Qwen3-VL-8B-Instruct,third site,18,after,0.7180873405308246,1.0
+Qwen3-VL-8B-Instruct,third site,19,before,0.6892294890062485,1.0
+Qwen3-VL-8B-Instruct,third site,19,after,0.6892294890062485,1.0
+Qwen3-VL-8B-Instruct,third site,20,before,0.7103050469524922,1.0
+Qwen3-VL-8B-Instruct,third site,20,after,0.7103050469524922,1.0
+Qwen3-VL-8B-Instruct,third site,21,before,0.7458510755301963,1.0
+Qwen3-VL-8B-Instruct,third site,21,after,0.7458510755301963,1.0
+Qwen3-VL-8B-Instruct,third site,22,before,0.7477767527714793,1.0
+Qwen3-VL-8B-Instruct,third site,22,after,0.7477767527714793,1.0
+Qwen3-VL-8B-Instruct,third site,23,before,0.8317175250072982,1.0
+Qwen3-VL-8B-Instruct,third site,23,after,0.8317175250072982,1.0
+Qwen3-VL-8B-Instruct,third site,24,before,0.8854996638413357,1.0
+Qwen3-VL-8B-Instruct,third site,24,after,0.8854996638413357,1.0
+Qwen3-VL-8B-Instruct,third site,25,before,0.8863169288394376,1.0
+Qwen3-VL-8B-Instruct,third site,25,after,0.8863169288394376,1.0
+Qwen3-VL-8B-Instruct,third site,26,before,0.9152510070112762,1.0
+Qwen3-VL-8B-Instruct,third site,26,after,0.9152510070112762,1.0
+Qwen3-VL-8B-Instruct,third site,27,before,0.9167743121285652,1.0
+Qwen3-VL-8B-Instruct,third site,27,after,0.9167743121285652,1.0
+Qwen3-VL-8B-Instruct,third site,28,before,0.9215732329513451,1.0
+Qwen3-VL-8B-Instruct,third site,28,after,0.9215732329513451,1.0
+Qwen3-VL-8B-Instruct,third site,29,before,0.9050639647760874,1.0
+Qwen3-VL-8B-Instruct,third site,29,after,0.9050639647760874,1.0
+Qwen3-VL-8B-Instruct,third site,30,before,0.9234097915680234,1.0
+Qwen3-VL-8B-Instruct,third site,30,after,0.9234097915680234,1.0
+Qwen3-VL-8B-Instruct,third site,31,before,0.9239237882216202,1.0
+Qwen3-VL-8B-Instruct,third site,31,after,0.9239237882216202,1.0
+Qwen3-VL-8B-Instruct,third site,32,before,0.916828282200859,1.0
+Qwen3-VL-8B-Instruct,third site,32,after,-2.5133004242009953e-05,0.0008272568229585886
+Qwen3-VL-8B-Instruct,third site,33,before,0.1697957406795265,0.04324055090546608
+Qwen3-VL-8B-Instruct,third site,33,after,0.1697957406795265,0.04324055090546608
+Qwen3-VL-8B-Instruct,third site,34,before,-0.0016769581203889333,0.06829492002725601
+Qwen3-VL-8B-Instruct,third site,34,after,-0.0016769581203889333,0.06829492002725601
+Qwen3-VL-8B-Instruct,third site,35,before,0.21505301589259285,0.07303333282470703
+Qwen3-VL-8B-Instruct,third site,35,after,0.21505301589259285,0.07303333282470703
